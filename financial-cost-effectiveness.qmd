@@ -113,7 +113,7 @@ ATCO-hour productivity, {{< var doc.year_report >}}
 
 ATCO-hour productivity varies significantly across the ACE sample. Observed differences should be considered together with other indicators such as ATCO employment and support costs. Multiple factors influence productivity, including operational conditions (traffic levels, airspace type, number of airports), legal and socio-economic aspects (labour laws), and institutional factors (e.g. governance arrangements). More details on the ATCO-hour productivity indicator will be provided in the ACE benchmarking report.
 
-@fig-figure-4-6 presents the employment costs per ATCO in OPS indicator at ANSP level for the year {{< var doc.year_report >}}. The dotted lines represent the 1^st^ and 3^rd^ quartiles (€`r q1_4_6` and €`r q3_4_6`, respectively).
+@fig-figure-4-6 presents the ATCOs in OPS employment costs per ATCO-hour indicator at ANSP level for the year {{< var doc.year_report >}}. The dotted lines represent the 1^st^ and 3^rd^ quartiles (€`r q1_4_6` and €`r q3_4_6`, respectively).
 
 ::: {#fig-figure-4-6}
 ```{r}

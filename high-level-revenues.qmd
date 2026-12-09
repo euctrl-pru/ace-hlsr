@@ -121,8 +121,9 @@ However, at ANSP level, traffic flows and characteristics changed significantly 
 
 [^2]: Performance Review Report, March 2026.
 
-As a result, eight ANSPs were below their 2015 traffic levels in 2025 (see @fig-Traffic_map) and 16 below 2019 levels. This inevitably impacted the levels and trends of ACE indicators for the most affected ANSPs.
+As a result, eight ANSPs were below their 2015 traffic levels in 2025 (see @fig-Traffic_map) and seven were more than -10% below their 2019 levels[^3]. This inevitably impacted the levels and trends of ACE indicators for the most affected ANSPs.
 
+[^3]: These include: ANS CR, DFS, EANS, Fintraffic ANS, LFV, LGS and Oro Navigacija.
 
 ::: {#fig-Traffic_map}
 ![](figures/Traffic_map.png)

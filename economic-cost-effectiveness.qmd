@@ -42,7 +42,7 @@ Trend of unit economic costs at Pan-European system level, {{< var doc.year_repo
 Economic gate-to-gate cost-effectiveness, {{< var doc.year_report >}} 
 :::
 
-For ten ANSPs ATFM delays represented more than 30% of their unit economic costs (see ANSPs with the largest red and yellow portions, e.g. M-NAV, BHANSA, HASP, SMATSA, DSNA, etc.). In absolute terms (cumulative ATFM delays in minutes) DSNA, DFS and ENAIRE generated 54% of the Pan-European system total ATFM delays.
+For ten ANSPs ATFM delays represented more than 30% of their unit economic costs (see ANSPs with the largest red and yellow portions, e.g. M-NAV, BHANSA, HASP, SMATSA, DSNA, etc.). 
 
 The primary sources of ATFM delays in 2025 were capacity and staffing shortages (47% of total ATFM delays), followed by adverse weather conditions (34% of total ATFM delays). 
 

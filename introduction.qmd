@@ -10,7 +10,7 @@ The objective of this document is to provide a first insight on the level of 202
 
 Economic information disclosure by ANSPs takes time as it depends on the publication of their financial statements, which can be a lengthy process. Indeed, after the finalisation of their financial accounts, ANSPs have to follow official procedures which include, inter alia, the preparation of an independent audit report and the formal approval for publication which is granted by the relevant authorities (sometimes at Ministry level). This explains the lag between the review of the 2025 operational performance presented in the Performance Review Report (published in March 2026) and the publication of this document in December 2026. 
 
-The final ACE benchmarking report will provide more detailed information on observed changes for selected performance indicators both at Pan-European system level and at ANSP level. This detailed analysis will particularly focus on ANSPs for which significant differences. 
+The final ACE benchmarking report will provide more detailed information on observed changes for selected performance indicators both at Pan-European system level and at ANSP level. This detailed analysis will particularly focus on ANSPs for which significant differences in costs are observed. The report will present the main drivers underlying these differences.
 
 @fig-figure-1-1 illustrates the timeline to produce the next ACE benchmarking report.
 
@@ -28,7 +28,7 @@ Twenty out of 38 ANSPs submitted their ACE 2025 data on time by 1^st^ July 2026 
 
 It should be noted that the data presented in this document are still [**preliminary and not yet fully validated**]{.underline}. Indeed, the data submission milestone is just the first step of a process which comprises a thorough verification and analysis of individual ANSP submissions. This validation exercise also includes a formal round of exchange between the PRU and each ANSP to ensure a common understanding of the data submitted by the ANSP.
 
-The data used in this document reflects the information received by 12^th^ of November 2025. @fig-figure-1-2 shows the status of the ACE data validation process for the data presented in this document.
+The data used in this document reflects the information received by 12^th^ of November 2026. @fig-figure-1-2 shows the status of the ACE data validation process for the data presented in this document.
 
 ::: {#fig-figure-1-2}
 ::: {.content-visible when-format="html"}
