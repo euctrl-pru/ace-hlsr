@@ -404,7 +404,7 @@ fig <- function(myfont, mywidth, myheight, vlegend, vdomain) {
       hoverlabel = list(bgcolor = "rgba(255,255,255,0.88)"),
       legend = list(
         orientation = 'h',
-        traceorder = 'reversed', #for some reason this does not work
+        traceorder = 'normal', #for some reason this does not work
         font = list(size = if_else(myfont == 8, myfont + 1, myfont + 3)),
         y = vlegend,
         x = -0.05,

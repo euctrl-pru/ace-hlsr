@@ -79,7 +79,7 @@ data_prep <- data_calc %>%
 
 data_plot <- data_prep %>%
   rename(
-    `Financial gate-to-gate cost-effectiveness` = FIN_CE,
+    `ATM/CNS provision cost-effectiveness` = FIN_CE,
     `Unit cost of en-route ATFM delays` = DELAY_ERT_CPH,
     `Unit cost of airport ATFM delays` = DELAY_ARP_CPH
   ) %>%
@@ -158,7 +158,7 @@ plot_all <- function(myfont, mywidth, myheight) {
       color = ~ factor(
         TYPE,
         levels = c(
-          "Financial gate-to-gate cost-effectiveness",
+          "ATM/CNS provision cost-effectiveness",
           "Unit cost of en-route ATFM delays",
           "Unit cost of airport ATFM delays"
         )
@@ -245,7 +245,7 @@ plot_all <- function(myfont, mywidth, myheight) {
       showlegend = F
     ) %>%
     config(
-      responsive = FALSE,
+      responsive = TRUE,
       displaylogo = FALSE,
       displayModeBar = F
       # modeBarButtons = list(list("toImage"))
@@ -261,7 +261,7 @@ plot_inset <- function(myfont) {
       color = ~ factor(
         TYPE,
         levels = c(
-          "Financial gate-to-gate cost-effectiveness",
+          "ATM/CNS provision cost-effectiveness",
           "Unit cost of en-route ATFM delays",
           "Unit cost of airport ATFM delays"
         )
@@ -360,7 +360,7 @@ plot_inset <- function(myfont) {
       showlegend = F
     ) %>%
     config(
-      responsive = FALSE,
+      responsive = TRUE,
       displaylogo = FALSE,
       displayModeBar = F
       # modeBarButtons = list(list("toImage"))
@@ -548,5 +548,5 @@ fig <- function(myfont, mywidth, myheight, vlegend, vdomain, myvposition) {
 if (knitr::is_latex_output()) {
   fig(8, 700, 480, -0.5, 0.92, 1.08)
 } else {
-  fig(8, NULL, 480, -0.5, 0.92, 1.08)
+  fig(8, NULL, 500, -0.5, 0.92, 1.08)
 }

@@ -26,6 +26,7 @@ p <- function(myfont, mywidth, myheight) {
       height = myheight,
       x = ~year_data,
       y = ~costs_per_cph,
+      name = 'ATM/CNS provision costs per composite flight-hour',
       yaxis = "y1",
       marker = list(color = ('#78B4F0')),
       text = ~ paste("  <b>", round(costs_per_cph, 0), "</b>"),
@@ -35,7 +36,7 @@ p <- function(myfont, mywidth, myheight) {
       textfont = list(color = '#FFFFFF', size = myfont + 1),
       type = "bar",
       hoverinfo = "none",
-      showlegend = F
+      showlegend = T
     ) %>%
     add_trace(
       inherit = FALSE,
@@ -186,7 +187,7 @@ p <- function(myfont, mywidth, myheight) {
 
 
 if (knitr::is_latex_output()) {
-  p(11, 500, 300)
+  p(11, 500, 330)
 } else {
-  p(12, NULL, 330)
+  p(12, NULL, 360)
 }
