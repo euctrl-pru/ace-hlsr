@@ -390,7 +390,7 @@ myannotations <- function(myfont, myvposition) {
       y = myvposition - 0.05,
       text = paste0(
         "<b>",
-        "European system avg. for financial cost-effectiveness: ",
+        "European system avg. for ATM/CNS provision cost-effectiveness: ",
         "\u20AC ",
         format(round(sys_avg_fce, 0), big.mark = " "),
         "</b>"
