@@ -1,6 +1,9 @@
 <<<<<<< HEAD
+<<<<<<< HEAD
 import * as tabsets from "./tabsets/tabsets.js";
 
+=======
+>>>>>>> hlsr-2025
 =======
 >>>>>>> hlsr-2025
 const sectionChanged = new CustomEvent("quarto-sectionChanged", {
@@ -70,9 +73,14 @@ window.document.addEventListener("DOMContentLoaded", function (_event) {
   };
 
 <<<<<<< HEAD
+<<<<<<< HEAD
   // dispatch for htmlwidgets
   // they use slideenter event to trigger resize
   function fireSlideEnter() {
+=======
+  // fire slideEnter for bootstrap tab activations (for htmlwidget resize behavior)
+  function fireSlideEnter(e) {
+>>>>>>> hlsr-2025
 =======
   // fire slideEnter for bootstrap tab activations (for htmlwidget resize behavior)
   function fireSlideEnter(e) {
@@ -82,7 +90,10 @@ window.document.addEventListener("DOMContentLoaded", function (_event) {
     window.document.dispatchEvent(event);
   }
 <<<<<<< HEAD
+<<<<<<< HEAD
 
+=======
+>>>>>>> hlsr-2025
 =======
 >>>>>>> hlsr-2025
   const tabs = window.document.querySelectorAll('a[data-bs-toggle="tab"]');
@@ -90,6 +101,7 @@ window.document.addEventListener("DOMContentLoaded", function (_event) {
     tab.addEventListener("shown.bs.tab", fireSlideEnter);
   });
 
+<<<<<<< HEAD
 <<<<<<< HEAD
   // dispatch for shiny
   // they use BS shown and hidden events to trigger rendering
@@ -113,6 +125,10 @@ window.document.addEventListener("DOMContentLoaded", function (_event) {
     },
     false
   );
+=======
+  // fire slideEnter for tabby tab activations (for htmlwidget resize behavior)
+  document.addEventListener("tabby", fireSlideEnter, false);
+>>>>>>> hlsr-2025
 =======
   // fire slideEnter for tabby tab activations (for htmlwidget resize behavior)
   document.addEventListener("tabby", fireSlideEnter, false);
@@ -277,10 +293,16 @@ window.document.addEventListener("DOMContentLoaded", function (_event) {
           const pathWithoutLeadingSlash = listingPath.listing.substring(1);
           for (const item of listingPath.items) {
 <<<<<<< HEAD
+<<<<<<< HEAD
             const encodedItem = encodeURI(item);
             if (
               encodedItem === currentPagePath ||
               encodedItem === currentPagePath + "index.html"
+=======
+            if (
+              item === currentPagePath ||
+              item === currentPagePath + "index.html"
+>>>>>>> hlsr-2025
 =======
             if (
               item === currentPagePath ||
@@ -788,7 +810,11 @@ window.document.addEventListener("DOMContentLoaded", function (_event) {
     // See if there is an active child to this element
     let hasActiveChild = false;
 <<<<<<< HEAD
+<<<<<<< HEAD
     for (const child of el.children) {
+=======
+    for (child of el.children) {
+>>>>>>> hlsr-2025
 =======
     for (child of el.children) {
 >>>>>>> hlsr-2025
@@ -852,8 +878,11 @@ window.document.addEventListener("DOMContentLoaded", function (_event) {
 });
 
 <<<<<<< HEAD
+<<<<<<< HEAD
 tabsets.init();
 =======
+=======
+>>>>>>> hlsr-2025
 // grouped tabsets
 window.addEventListener("pageshow", (_event) => {
   function getTabSettings() {
@@ -946,6 +975,9 @@ window.addEventListener("pageshow", (_event) => {
     }
   }
 });
+<<<<<<< HEAD
+>>>>>>> hlsr-2025
+=======
 >>>>>>> hlsr-2025
 
 function throttle(func, wait) {

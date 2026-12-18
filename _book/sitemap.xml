@@ -3,6 +3,7 @@
   <url>
     <loc>https://eurocontrol.int/index.html</loc>
 <<<<<<< HEAD
+<<<<<<< HEAD
     <lastmod>2026-07-07T15:08:23.266Z</lastmod>
   </url>
   <url>
@@ -29,6 +30,8 @@
     <loc>https://eurocontrol.int/disclaimer.html</loc>
     <lastmod>2026-07-07T15:08:23.172Z</lastmod>
 =======
+=======
+>>>>>>> hlsr-2025
     <lastmod>2026-11-11T12:33:18.409Z</lastmod>
   </url>
   <url>
@@ -50,6 +53,9 @@
   <url>
     <loc>https://eurocontrol.int/disclaimer.html</loc>
     <lastmod>2024-03-13T15:04:05.634Z</lastmod>
+<<<<<<< HEAD
+>>>>>>> hlsr-2025
+=======
 >>>>>>> hlsr-2025
   </url>
 </urlset>

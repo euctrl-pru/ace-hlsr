@@ -9,6 +9,7 @@ const kResultsArg = "show-results";
 const kItemTypeMoreHref = "0767FDFD-0422-4E5A-BC8A-3BE11E5BBA05";
 
 <<<<<<< HEAD
+<<<<<<< HEAD
 // Capture search params and clean ?q= from URL at module load time, before
 // any DOMContentLoaded handlers run. quarto-nav.js resolves all <a> hrefs
 // against window.location during DOMContentLoaded — if ?q= is still present,
@@ -21,6 +22,8 @@ if (kQuery) {
   window.history.replaceState({}, "", replacementUrl);
 }
 
+=======
+>>>>>>> hlsr-2025
 =======
 >>>>>>> hlsr-2025
 window.document.addEventListener("DOMContentLoaded", function (_event) {
@@ -53,7 +56,12 @@ window.document.addEventListener("DOMContentLoaded", function (_event) {
   // A `q` query param is expected when the user follows a search
   // to this page
 <<<<<<< HEAD
+<<<<<<< HEAD
   const query = kQuery;
+=======
+  const currentUrl = new URL(window.location);
+  const query = currentUrl.searchParams.get(kQueryArg);
+>>>>>>> hlsr-2025
 =======
   const currentUrl = new URL(window.location);
   const query = currentUrl.searchParams.get(kQueryArg);
@@ -63,6 +71,7 @@ window.document.addEventListener("DOMContentLoaded", function (_event) {
 
   // highlight matches on the page
   if (query && mainEl) {
+<<<<<<< HEAD
 <<<<<<< HEAD
     highlight(query, mainEl);
 
@@ -83,6 +92,8 @@ window.document.addEventListener("DOMContentLoaded", function (_event) {
       }
     }, { once: true });
 =======
+=======
+>>>>>>> hlsr-2025
     // perform any highlighting
     highlight(escapeRegExp(query), mainEl);
 
@@ -90,6 +101,9 @@ window.document.addEventListener("DOMContentLoaded", function (_event) {
     const replacementUrl = new URL(window.location);
     replacementUrl.searchParams.delete(kQueryArg);
     window.history.replaceState({}, "", replacementUrl);
+<<<<<<< HEAD
+>>>>>>> hlsr-2025
+=======
 >>>>>>> hlsr-2025
   }
 
@@ -104,7 +118,10 @@ window.document.addEventListener("DOMContentLoaded", function (_event) {
   };
 
 <<<<<<< HEAD
+<<<<<<< HEAD
 =======
+=======
+>>>>>>> hlsr-2025
   // Clear search highlighting when the user scrolls sufficiently
   const resetFn = () => {
     resetHighlighting("");
@@ -117,6 +134,9 @@ window.document.addEventListener("DOMContentLoaded", function (_event) {
   window.addEventListener("quarto-hrChanged", resetFn);
   window.addEventListener("quarto-sectionChanged", resetFn);
 
+<<<<<<< HEAD
+>>>>>>> hlsr-2025
+=======
 >>>>>>> hlsr-2025
   // Responsively switch to overlay mode if the search is present on the navbar
   // Note that switching the sidebar to overlay mode requires more coordinate (not just
@@ -233,8 +253,13 @@ window.document.addEventListener("DOMContentLoaded", function (_event) {
                       ? language["search-hide-matches-text"]
                       : remainingCount === 1
 <<<<<<< HEAD
+<<<<<<< HEAD
                         ? `${remainingCount} ${language["search-more-match-text"]}`
                         : `${remainingCount} ${language["search-more-matches-text"]}`,
+=======
+                      ? `${remainingCount} ${language["search-more-match-text"]}`
+                      : `${remainingCount} ${language["search-more-matches-text"]}`,
+>>>>>>> hlsr-2025
 =======
                       ? `${remainingCount} ${language["search-more-match-text"]}`
                       : `${remainingCount} ${language["search-more-matches-text"]}`,
@@ -357,8 +382,14 @@ window.document.addEventListener("DOMContentLoaded", function (_event) {
                 "div",
                 {
 <<<<<<< HEAD
+<<<<<<< HEAD
                   class: `quarto-search-no-results${hasQuery ? "" : " no-query"
                     }`,
+=======
+                  class: `quarto-search-no-results${
+                    hasQuery ? "" : " no-query"
+                  }`,
+>>>>>>> hlsr-2025
 =======
                   class: `quarto-search-no-results${
                     hasQuery ? "" : " no-query"
@@ -410,12 +441,15 @@ window.document.addEventListener("DOMContentLoaded", function (_event) {
 
             item({ item, createElement }) {
 <<<<<<< HEAD
+<<<<<<< HEAD
               if (item.text && item.href && !item.href.includes('?q=')) {
                 const [main, hash] = item.href.split('#')
                 const hashAppend = hash ? '#' + hash : ''
                 item.href = main + '?q=' + encodeURIComponent(state.query) + hashAppend
               }
 
+=======
+>>>>>>> hlsr-2025
 =======
 >>>>>>> hlsr-2025
               return renderItem(
@@ -529,6 +563,7 @@ function configurePlugins(quartoSearchOptions) {
         window["@algolia/autocomplete-plugin-algolia-insights"]
       ) {
 <<<<<<< HEAD
+<<<<<<< HEAD
         // Check if cookie consent is enabled from search options
         const cookieConsentEnabled = algoliaOptions["cookie-consent-enabled"] || false;
 
@@ -543,10 +578,15 @@ function configurePlugins(quartoSearchOptions) {
           useCookie: cookieConsentEnabled,
           userToken: userToken,
 =======
+=======
+>>>>>>> hlsr-2025
         window.aa("init", {
           appId,
           apiKey,
           useCookie: true,
+<<<<<<< HEAD
+>>>>>>> hlsr-2025
+=======
 >>>>>>> hlsr-2025
         });
 
@@ -1174,6 +1214,7 @@ function clearHighlight(searchterm, el) {
 }
 
 <<<<<<< HEAD
+<<<<<<< HEAD
 /** Get all html nodes under the given `root` that don't have children. */
 function getLeafNodes(root) {
   let leaves = [];
@@ -1370,6 +1411,8 @@ function highlight(searchStr, el) {
     markMatches(node, lohis)
   }
 =======
+=======
+>>>>>>> hlsr-2025
 function escapeRegExp(string) {
   return string.replace(/[.*+?^${}()|[\]\\]/g, "\\$&"); // $& means the whole matched string
 }
@@ -1422,6 +1465,9 @@ function highlight(term, el) {
       highlight(term, node);
     }
   }
+<<<<<<< HEAD
+>>>>>>> hlsr-2025
+=======
 >>>>>>> hlsr-2025
 }
 
