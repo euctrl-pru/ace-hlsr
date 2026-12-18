@@ -2,6 +2,7 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   <url>
     <loc>https://eurocontrol.int/index.html</loc>
+<<<<<<< HEAD
     <lastmod>2026-07-07T15:08:23.266Z</lastmod>
   </url>
   <url>
@@ -27,5 +28,28 @@
   <url>
     <loc>https://eurocontrol.int/disclaimer.html</loc>
     <lastmod>2026-07-07T15:08:23.172Z</lastmod>
+=======
+    <lastmod>2026-11-11T12:33:18.409Z</lastmod>
+  </url>
+  <url>
+    <loc>https://eurocontrol.int/introduction.html</loc>
+    <lastmod>2026-12-15T09:56:21.913Z</lastmod>
+  </url>
+  <url>
+    <loc>https://eurocontrol.int/high-level-revenues.html</loc>
+    <lastmod>2026-12-14T15:18:45.740Z</lastmod>
+  </url>
+  <url>
+    <loc>https://eurocontrol.int/economic-cost-effectiveness.html</loc>
+    <lastmod>2026-12-14T15:10:56.624Z</lastmod>
+  </url>
+  <url>
+    <loc>https://eurocontrol.int/financial-cost-effectiveness.html</loc>
+    <lastmod>2026-12-14T15:09:52.371Z</lastmod>
+  </url>
+  <url>
+    <loc>https://eurocontrol.int/disclaimer.html</loc>
+    <lastmod>2024-03-13T15:04:05.634Z</lastmod>
+>>>>>>> hlsr-2025
   </url>
 </urlset>

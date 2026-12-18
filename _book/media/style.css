@@ -115,4 +115,35 @@ div.callout.callout {
 
 .gt_table{
   margin-bottom: 0px;
+<<<<<<< HEAD
+=======
+}
+
+/* Center figure captions in HTML */
+figcaption.quarto-float-caption-figure,
+figcaption.quarto-float-fig {
+  text-align: center;
+}
+
+#evo-cost .html-widget {
+  height: 230px !important;
+}
+
+#fig-figure-3-2 .html-widget {
+  height: 500px !important;
+}
+
+#fig-figure-4-1 .html-widget {
+  height: 360px !important;
+}
+
+#fig-figure-4-7 .html-widget {
+  height: 480px !important;
+}
+
+#fig-figure-4-4 .html-widget,
+#fig-figure-4-5 .html-widget,
+#fig-figure-4-6 .html-widget {
+  height: 450px !important;
+>>>>>>> hlsr-2025
 }
