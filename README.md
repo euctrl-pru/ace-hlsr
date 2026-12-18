@@ -48,7 +48,7 @@ Note that when rendering in one format, it will erase the files from the other f
     6.3. Push the branch: `git push -u origin hlsr-202x`
 
 
-Once the branch deployment succeeds, its expected URL is:
+Once the branch deployment succeeds, its expected URL is: 
 
 https://hlsr-202x--ace-hlsr.netlify.app/
 
